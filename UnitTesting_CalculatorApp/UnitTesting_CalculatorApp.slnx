@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../UnitTestProjectFor_CalculatorApp_/UnitTestProjectFor_CalculatorApp.csproj" Id="fde7035e-109d-468f-8739-859613811102" />
+  <Project Path="UnitTesting_CalculatorApp.csproj" Id="df3c5ff5-55e9-4ea0-8342-633c3c3c4425" />
+</Solution>
